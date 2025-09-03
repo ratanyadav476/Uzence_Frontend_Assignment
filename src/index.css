@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+@layer components {
+  .input-base {
+    @apply w-full rounded-2xl outline-none transition-shadow duration-150;
+  }
+  .input-outlined {
+    @apply border border-gray-300 dark:border-gray-700 bg-white/80 dark:bg-gray-800/80 focus:ring-2 focus:ring-indigo-500;
+  }
+  .input-filled {
+    @apply bg-gray-100 dark:bg-gray-800 border border-transparent focus:ring-2 focus:ring-indigo-500;
+  }
+  .input-ghost {
+    @apply bg-transparent border border-transparent focus:ring-2 focus:ring-indigo-500;
+  }
+  .input-sm { @apply text-sm px-3 py-2; }
+  .input-md { @apply text-base px-4 py-2.5; }
+  .input-lg { @apply text-lg px-5 py-3; }
+}
